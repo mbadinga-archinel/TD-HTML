@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabon Actu - Les actualités du Gabon</title>
+    <style>
+        /* Style de base pour rendre la page lisible */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #006633;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #004d26;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        article {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+
+        article img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        article h2 {
+            color: #006633;
+        }
+
+        aside {
+            background-color: #e8f5e9;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        form label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        form input[type="email"] {
+            padding: 5px;
+            width: 250px;
+        }
+
+        form button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #006633;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <h1>Gabon Actu</h1>
+        <p>Toute l'actualité du Gabon en un clic</p>
+    </header>
+
+    <!-- Menu de navigation avec 4 liens -->
+    <nav aria-label="Menu principal">
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#politique">Politique</a></li>
+            <li><a href="#sport">Sport</a></li>
+            <li><a href="#culture">Culture</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu principal : les 3 articles -->
+    <main>
+
+        <article id="politique">
+            <h2>Le Gabon lance un nouveau programme numérique</h2>
+            <p>Publié le <time datetime="2026-07-10">10 juillet 2026</time></p>
+            <img src="https://picsum.photos/seed/numerique/600/300" alt="Illustration du programme numérique gabonais">
+            <p>Le gouvernement gabonais a annoncé le lancement d'un vaste programme
+            de transformation numérique. L'objectif est de connecter les administrations
+            et de former les jeunes aux métiers du digital d'ici 2030.</p>
+            <a href="#politique">Lire la suite</a>
+        </article>
+
+        <article id="sport">
+            <h2>Les Panthères préparent la prochaine CAN</h2>
+            <p>Publié le <time datetime="2026-07-08">8 juillet 2026</time></p>
+            <img src="https://picsum.photos/seed/football/600/300" alt="Équipe de football à l'entraînement">
+            <p>La sélection nationale de football a entamé son stage de préparation
+            à Libreville. Le sélectionneur a convoqué plusieurs jeunes joueurs
+            prometteurs pour renforcer l'effectif avant les éliminatoires.</p>
+            <a href="#sport">Lire la suite</a>
+        </article>
+
+        <article id="culture">
+            <h2>Festival des arts et traditions à Libreville</h2>
+            <p>Publié le <time datetime="2026-07-05">5 juillet 2026</time></p>
+            <img src="https://picsum.photos/seed/festival/600/300" alt="Scène du festival culturel de Libreville">
+            <p>La capitale accueille cette semaine le grand festival des arts et
+            traditions du Gabon. Danses, musiques et artisanat des neuf provinces
+            sont à l'honneur pendant cinq jours.</p>
+            <a href="#culture">Lire la suite</a>
+        </article>
+
+        <!-- Barre latérale avec le formulaire d'abonnement -->
+        <aside>
+            <h2>Abonnez-vous à la newsletter</h2>
+            <p>Recevez chaque matin les grands titres de l'actualité.</p>
+            <form action="#" method="post">
+                <label for="email">Votre adresse email :</label>
+                <input type="email" id="email" name="email" placeholder="exemple@gmail.com" required>
+
+                <label>
+                    <input type="checkbox" id="conditions" name="conditions" required>
+                    J'accepte de recevoir la newsletter
+                </label>
+
+                <button type="submit">S'abonner</button>
+            </form>
+        </aside>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Gabon Actu - Tous droits réservés</p>
+        <p>TD réalisé par Mbadinga Archinel Areinji</p>
+    </footer>
+
+</body>
+</html>
